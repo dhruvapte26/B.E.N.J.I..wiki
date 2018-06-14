@@ -2,7 +2,7 @@ Welcome Mentors!
 
 As a part of an open-source program or just as a free-lancer, B.E.N.J.I. is proud to have you as a mentor. However, there are some guidelines you need to follow:
 
-- Ensure that your mentees and **you too** read the **code-of-conduct.md** and **readme.md** before contributing.
+- Ensure that your mentees and **you too** read the `code-of-conduct.md` and `readme.md` before contributing.
 
 - If a mentee asks you a doubt, you are supposed to reply him/her as soon as possible. If you have other commitments too, you may share them for a reply to answer back late
 
