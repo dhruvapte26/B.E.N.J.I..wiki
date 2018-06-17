@@ -23,6 +23,8 @@ But you need to follow a few guidelines too:
 
 - **Do not send PRs** regarding a typo or line-break. It will be frowned upon. Secondly, while sending a PR, please describe what did you do to make a PR: in 3-4 sentences at most.
 
+- If sending PRs that have new features for B.E.N.J.I., please try to put a `.gif` video of your feature working on your system.
+
 - In case, you are having problems from the mentors or anyone else, feel free to contact the maintainer(me). I generally reply within 24 hours.
 
 - Please prepare your documentation regularly. Open source is not an end semester exam where you do everything on the last night.
